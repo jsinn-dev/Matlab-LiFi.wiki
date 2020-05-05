@@ -21,7 +21,7 @@ Les valeurs d'initialisation sont :
 ## Principe
 L'encodage LDPC (Low Density Parity Check) concatène des bits de parité au message utile, ce qui permet à la réception de détecter les bits erronés et de les corriger.
 
-La sortie `B` de l'encodeur LDPC peut s'exprimer simplement le produit d'un vecteur d'entrée `A` par une matrice de parity-check `H` : 
+La sortie `B` de l'encodeur LDPC peut s'exprimer simplement comme le produit d'un vecteur d'entrée `A` par une matrice de parity-check `H` : 
 
 `B = H*A`
 
