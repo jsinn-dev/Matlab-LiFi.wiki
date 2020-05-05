@@ -25,7 +25,7 @@ La sortie `B` de l'encodeur LDPC peut s'exprimer simplement comme le produit d'u
 
 `B = H*A`
 
-La matrice `H` à utiliser dépend du code rate choisi (`1/2, 2/3, 5/6, 16/18, 20/21`) et est donnée sous sa forme compacte dans la norme LiFi. Par exemple : 
+La matrice `H` à utiliser dépend du code rate choisi (`1/2, 2/3, 5/6, 16/18, 20/21`) et de la taille des blocs d'informations à transmettre (`168, 960, 4320`). La matrice `H` est donnée sous sa forme compacte dans la norme LiFi, par exemple : 
 |![](https://puu.sh/FGG9t/c67c000e61.png)|
 |:--:|
 |*Exemple de matrice de parity-check sous forme compacte*|
