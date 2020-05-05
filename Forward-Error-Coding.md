@@ -3,11 +3,11 @@
 Le scrambler mélange les bits en entrée pour éviter les longues séquences de bits de même valeur.
 
 La sortie binaire du scrambler à l'instant _t_ est :
-* b[t] = b[t-23] + b[t-18] + 1
+* `b[t] = b[t-23] + b[t-18] + 1`
 
 Les valeurs d'initialisation sont :
-* b[0]...b[22] = [0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0] pour le header
-* b[0]...b[22] = [a b c d 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1] pour le payload avec a, b, c, d les 4 premiers bits obtenus en fin de passage du header
+* `b[0]...b[22] = [0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0]` pour le header
+* `b[0]...b[22] = [a b c d 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]` pour le payload avec a, b, c, d les 4 premiers bits obtenus en fin de passage du header
 
 |![](https://puu.sh/FGDPC/f2f5136f17.png)|
 |:--:|
@@ -18,5 +18,21 @@ Les valeurs d'initialisation sont :
 |*Paramètres du scrambler*|
 
 # LDPC encoder
+## Principe
+L'encodage LDPC (Low Density Parity Check) concatène des bits de parité au message utile, ce qui permet à la réception de détecter les bits erronés et de les corriger.
+
+La sortie `B` de l'encodeur LDPC peut s'exprimer simplement le produit d'un vecteur d'entrée `A` par une matrice de parity-check `H` : 
+
+`B = H*A`
+
+La matrice `H` dépend du code rate, et est donnée sous sa forme compacte dans la norme LiFi. Par exemple : 
+|![](https://puu.sh/FGG9t/c67c000e61.png)|
+|:--:|
+|*Exemple de matrice de parity-check sous forme compacte*|
+
+## Simulink
+|![](https://puu.sh/FGFz2/289884fc9f.png)|
+|:--:|
+|*Paramètres de l'encodeur LDPC*|
 
 # Puncturing
