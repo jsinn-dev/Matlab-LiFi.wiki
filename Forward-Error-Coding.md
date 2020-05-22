@@ -41,6 +41,6 @@ La matrice `H` à utiliser dépend du code rate choisi (`1/2, 2/3, 5/6, 16/18, 2
 Le puncturing consiste à supprimer certains bit de parité si nécessaire et donc augmenter le code rate sans avoir à modifier le décodeur. Il offre donc un paramètre de réglage supplémentaire du code rate, plus flexible.
 
 ## Simulink
-|![](https://puu.sh/FGHdc/1a28e99b52.png)|
+|![](https://puu.sh/FNAyi/d75df959a6.png)|
 |:--:|
 |*Paramètres du bloc de puncturing*|
