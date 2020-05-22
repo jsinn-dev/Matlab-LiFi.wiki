@@ -14,7 +14,7 @@ Les valeurs d'initialisation sont :
 |*Scrambler for the header and payload data in LC optimized mode*|
 ## Simulink
 Le vecteur d'initialisation est `[1 1 1 1 ... 1]` car toutes les données transmises seront considérées comme faisant partie du payload par souci de simplicité.
-|![](https://puu.sh/FGFz2/289884fc9f.png)|
+|![](https://puu.sh/FNApC/5362ce70f6.png)|
 |:--:|
 |*Paramètres du scrambler*|
 
