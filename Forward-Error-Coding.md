@@ -13,7 +13,7 @@ Les valeurs d'initialisation sont :
 |:--:|
 |*Scrambler for the header and payload data in LC optimized mode*|
 ## Simulink
-|![](https://puu.sh/FGEej/b7900fa3ef.png)|
+|![](https://puu.sh/FNApC/5362ce70f6.png)|
 |:--:|
 |*Paramètres du scrambler*|
 
