@@ -3,7 +3,7 @@
 Le scrambler mélange les bits en entrée pour éviter les longues séquences de bits de même valeur.
 
 La sortie binaire du scrambler à l'instant _t_ est :
-* `out[t] = out[t-23] + out[t-18] + in[t]`
+* `out[t] = in[t] + out[t-18] + out[t-23]`
 
 Les valeurs d'initialisation sont :
 * `out[0]...out[22] = [0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0]` pour le header
