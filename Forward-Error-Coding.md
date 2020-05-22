@@ -13,7 +13,8 @@ Les valeurs d'initialisation sont :
 |:--:|
 |*Scrambler for the header and payload data in LC optimized mode*|
 ## Simulink
-|![](https://puu.sh/FNApC/5362ce70f6.png)|
+Le vecteur d'initialisation est `[1 1 1 1 ... 1]` car toutes les données transmises seront considérées comme faisant partie du payload par souci de simplicité.
+|![](https://puu.sh/FGFz2/289884fc9f.png)|
 |:--:|
 |*Paramètres du scrambler*|
 
@@ -31,7 +32,6 @@ La matrice `H` à utiliser dépend du code rate choisi (`1/2, 2/3, 5/6, 16/18, 2
 |*Exemple de matrice de parity-check sous forme compacte*|
 
 ## Simulink
-Le vecteur d'initialisation est `[1 1 1 1 ... 1]` car toutes les données transmises seront considérées comme faisant partie du payload par souci de simplicité.
 |![](https://puu.sh/FGFz2/289884fc9f.png)|
 |:--:|
 |*Paramètres de l'encodeur LDPC*|
