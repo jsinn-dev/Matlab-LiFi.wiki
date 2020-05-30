@@ -18,3 +18,8 @@ Le schéma suivant démontre que cette opération se fait sans perte d'informati
 |:--:|
 |*Principe de fonctionnement du bloc up-shift*|
 
+Le détail des opérations dans le domaine temporel se présente comme suit : 
+|![](https://puu.sh/FQCmG/97bc638baa.png)|
+|:--:|
+|*Développement mathématique des opérations précédentes*|
+
